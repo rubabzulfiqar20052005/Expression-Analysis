@@ -94,22 +94,26 @@ Input Image (96 × 96 × 3)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-Expression-Analysis-AI/
-│
-├── 📄 app.py                  # Streamlit web application
-├── 📄 model.py                # Model training script
-├── 📄 preprocessing.py        # Data preprocessing & EDA
-├── 📄 webcam.py               # Real-time webcam detection
-├── 📄 requirements.txt        # Python dependencies
-│
-├── 📊 class_distribution.png  # Dataset class distribution plot
-├── 📊 sample_images.png       # Sample training images
-├── 📊 training_history.png    # Training accuracy/loss curves
-│
-└── 📄 README.md               # Project documentation
+Expression-Analysis/
+|
+|-- app.py                   Web application (Streamlit)
+|-- model.py                 Model training script
+|-- preprocessing.py         Data loading, EDA, augmentation
+|-- webcam.py                Real-time webcam detection
+|-- evaluate.py              Model evaluation script
+|
+|-- best_model.h5            Trained model weights
+|
+|-- class_distribution.png   Dataset class balance visualization
+|-- sample_images.png        Sample training images
+|-- training_history.png     Accuracy and loss curves
+|-- confusion_matrix.png     Per-class prediction results
+|-- per_class_accuracy.png   Accuracy breakdown by emotion
+|
+|-- README.md
 ```
 
 ---
